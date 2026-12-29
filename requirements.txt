@@ -1,0 +1,5 @@
+Flask>=3.0
+Pillow>=10.0
+pillow-heif>=0.18   # doc anh HEIC/HEIF (iPhone)
+rawpy>=0.21         # doc anh RAW (CR2, NEF, ARW, DNG, ORF, RW2, RAF...)
+exifread>=3.0       # doc ngay chup EXIF cho file RAW
